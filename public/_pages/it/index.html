@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link href="/vendor/bootstrap.ltr.min.css?5.3.3" rel="stylesheet">
 <link href="/vendor/bootstrap-icons.min.css?1.11.3" rel="stylesheet">
-<link href="/css/app.css?mvdrc6jk" rel="stylesheet">
+<link href="/css/app.css?mxd8exgm" rel="stylesheet">
 <link rel="icon" type="image/x-icon" href="/favicon.ico">
 <link rel="icon" type="image/png" sizes="192x192" href="/favicon.png" />
 <style>
@@ -71,6 +71,9 @@
             <li class="nav-item">
                 <a class="nav-link " href="/metadata"><i class="bi bi-tags"></i> <span class="d-none d-md-inline-block">Metadata</span></a>
             </li>
+            <li class="nav-item">
+                <a class="nav-link " href="/compress"><i class="bi bi-chevron-bar-contract"></i> <span class="d-none d-md-inline-block" data-cfx="nav_compress"></span></a>
+            </li>
                         <li class="nav-item d-none" id="nav-shares">
                 <a class="nav-link " href="/shares" data-cfx-title="nav_shares"><i class="bi bi-people-fill"></i> <span class="d-none d-md-inline-block" data-cfx="nav_shares"></span></a>
             </li>
@@ -131,16 +134,24 @@
             </div>
         </div>
     </div>
+    <div class="col-lg-5 col-md-10 col-sm-12 mt-4">
+        <div class="card shadow-sm">
+          <a tabindex="-1" href="/compress" class="card-header text-body-secondary link-underline link-underline-opacity-0" data-cfx="nav_compress"></a>
+          <div class="list-group list-group-flush">
+            <a href="/compress" class="list-group-item list-group-item-action position-relative"><i class="bi bi-chevron-bar-contract"></i> <span data-cfx="index_compress"></span><span class="badge rounded-pill text-dark border border-dark position-absolute top-50 end-0 translate-middle-y me-3">Nuovo</span></a>
+            </div>
+        </div>
+    </div>
     </div>
 </div>
 <footer class="text-center text-muted mb-2 mt-3 opacity-75 small">
     <a href="https://github.com/24eme/signaturepdf?tab=readme-ov-file#signature-pdf-libre">Signature PDF</a> - Software libero <span class="d-none d-md-inline">sotto licenza AGPL-3.0 : <a href="https://github.com/TON-COMPTE/signaturepdf-cloudflare">vedi il codice sorgente</a> (<a href="https://github.com/24eme/signaturepdf/tree/9e2811a">24eme/signaturepdf 9e2811a</a>)</span>
 </footer>
-<script src="/js/cf-extras.js?mvdrc6jk"></script>
+<script src="/js/cf-extras.js?mxd8exgm"></script>
 
 <span id="is_mobile" class="d-md-none"></span>
 <script src="/vendor/bootstrap.bundle.min.js?5.3.3"></script>
-<script src="/js/common.js?mvdrc6jk"></script>
+<script src="/js/common.js?mxd8exgm"></script>
 <script>
     document.querySelector('#search_tools').addEventListener('keyup', function(e) {
         let searchTerm = this.value;

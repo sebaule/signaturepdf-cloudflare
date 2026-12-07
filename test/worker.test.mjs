@@ -51,7 +51,7 @@ try {
   console.log('Worker local prêt, mot de passe actif');
 
   await test('les pages d’outils redirigent vers /login sans connexion', async () => {
-    for (const p of ['/', '/signature', '/organization', '/metadata', '/shares']) {
+    for (const p of ['/', '/signature', '/organization', '/metadata', '/compress', '/shares']) {
       const r = await get(p);
       assert.equal(r.status, 303, p);
       assert.match(r.headers.get('location'), /\/login\?next=/, p);
@@ -86,7 +86,7 @@ try {
     if (r.status === 303) assert.equal(r.headers.get('location'), '/');
   });
   await test('connecté : toutes les pages d’outils s’ouvrent, y compris Mes partages', async () => {
-    for (const p of ['/', '/signature', '/organization', '/metadata', '/shares']) {
+    for (const p of ['/', '/signature', '/organization', '/metadata', '/compress', '/shares']) {
       const r = await get(p, { Cookie: cookie });
       assert.equal(r.status, 200, p);
       assert.match(await r.text(), /<html/, p);

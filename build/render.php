@@ -90,6 +90,7 @@ $map = [
     'organization'     => ['organization.html.php', ['activeTab' => 'organize']],
     'metadata'         => ['metadata.html.php',     ['activeTab' => 'metadata']],
     'shares'           => ['shares.html.php',       ['activeTab' => 'shares']],
+    'compress'         => ['compress.html.php',     ['activeTab' => 'compress']],
 ];
 if (!isset($map[$page])) { fwrite(STDERR, "page inconnue: $page\n"); exit(1); }
 

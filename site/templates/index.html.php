@@ -63,6 +63,14 @@
             </div>
         </div>
     </div>
+    <div class="col-lg-5 col-md-10 col-sm-12 mt-4">
+        <div class="card shadow-sm">
+          <a tabindex="-1" href="<?php echo $REVERSE_PROXY_URL; ?>/compress" class="card-header text-body-secondary link-underline link-underline-opacity-0" data-cfx="nav_compress"></a>
+          <div class="list-group list-group-flush">
+            <a href="<?php echo $REVERSE_PROXY_URL; ?>/compress" class="list-group-item list-group-item-action position-relative"><i class="bi bi-chevron-bar-contract"></i> <span data-cfx="index_compress"></span><span class="badge rounded-pill text-dark border border-dark position-absolute top-50 end-0 translate-middle-y me-3"><?php echo _("New") ?></span></a>
+            </div>
+        </div>
+    </div>
     </div>
 </div>
 <?php include('components/footer.html.php'); ?>

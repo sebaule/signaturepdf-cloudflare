@@ -565,7 +565,7 @@ export default {
         // Lien de partage : ouvert à qui possède le lien complet (id + clé dans le #)
         if (/^\/signature\/[a-z0-9]{10,64}\/?$/.test(path)) return servePage(request, env, url, 'signature-shared');
 
-        const toolPages = { '/': 'index', '/index.html': 'index', '/signature': 'signature', '/signature/': 'signature', '/organization': 'organization', '/metadata': 'metadata', '/shares': 'shares' };
+        const toolPages = { '/': 'index', '/index.html': 'index', '/signature': 'signature', '/signature/': 'signature', '/organization': 'organization', '/metadata': 'metadata', '/compress': 'compress', '/shares': 'shares' };
         if (toolPages[path]) {
           if (!(await isAuthed(request, env))) {
             return Response.redirect(new URL('/login?next=' + encodeURIComponent(path === '/index.html' ? '/' : path), url), 303);

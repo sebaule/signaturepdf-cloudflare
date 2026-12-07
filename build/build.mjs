@@ -12,17 +12,16 @@ const site = join(root, 'site');
 const out = join(root, 'public');
 
 const LANGS = ['ar', 'de', 'en', 'es', 'eu', 'fr', 'it', 'gl', 'kab', 'nl', 'oc', 'pl', 'ro', 'ta', 'tr'];
-const PAGES = ['index', 'signature', 'signature-shared', 'organization', 'metadata', 'shares'];
+const PAGES = ['index', 'signature', 'signature-shared', 'organization', 'metadata', 'shares', 'compress'];
 const SOURCE_URL = process.env.SOURCE_URL || 'https://github.com/TON-COMPTE/signaturepdf-cloudflare';
 const BUILD_ID = process.env.BUILD_ID || Date.now().toString(36);
 
 rmSync(out, { recursive: true, force: true });
 mkdirSync(out, { recursive: true });
 
-// fichiers statiques (css, js, vendor, logos...) sans le point d'entrée PHP ni la compression serveur
+// fichiers statiques (css, js, vendor, logos...) sans le point d'entrée PHP
 cpSync(join(site, 'public'), out, { recursive: true });
 rmSync(join(out, 'index.php'), { force: true });
-rmSync(join(out, 'js', 'compress.js'), { force: true });
 
 // PDF de démonstration servis localement
 mkdirSync(join(out, 'demo'), { recursive: true });

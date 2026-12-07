@@ -122,7 +122,8 @@ Les pages HTML (15 langues × 6 pages) sont générées à partir des gabarits P
 | Signatures dans le PDF | vectorielles | **images PNG haute définition** (~270 dpi) |
 | « Image → vecteur » | potrace | vectorisation simplifiée dans le navigateur |
 | Mise à plat (zones masquées, filigrane) | ImageMagick | rasterisation pdf.js à 200 dpi dans le navigateur (le texte masqué est réellement supprimé) |
-| Compression PDF, OCR, signature par certificat du serveur | oui | **retirés** (nécessitent des programmes serveur) |
+| OCR, signature par certificat du serveur | oui | **retirés** (nécessitent des programmes serveur) |
+| Compression PDF | oui (Ghostscript côté serveur) | **refaite dans le navigateur** : page « Alléger », taille maximale au choix |
 | Limite de taille | configurable PHP | 20 Mo par PDF partagé (limite KV) |
 
 Les signatures apposées sont des **signatures manuscrites numérisées** (comme l'outil d'origine), pas des signatures électroniques qualifiées.

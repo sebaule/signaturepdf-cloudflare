@@ -29,6 +29,9 @@
             <li class="nav-item">
                 <a class="nav-link <?php if ($activeTab === "metadata"): ?>active<?php endif; ?>" href="<?php echo $REVERSE_PROXY_URL; ?>/metadata"><i class="bi bi-tags"></i> <span class="d-none d-md-inline-block"><?php echo _("Metadata"); ?></span></a>
             </li>
+            <li class="nav-item">
+                <a class="nav-link <?php if ($activeTab === "compress"): ?>active<?php endif; ?>" href="<?php echo $REVERSE_PROXY_URL; ?>/compress"><i class="bi bi-chevron-bar-contract"></i> <span class="d-none d-md-inline-block" data-cfx="nav_compress"></span></a>
+            </li>
             <?php endif; ?>
             <li class="nav-item d-none" id="nav-shares">
                 <a class="nav-link <?php if ($activeTab === "shares"): ?>active<?php endif; ?>" href="<?php echo $REVERSE_PROXY_URL; ?>/shares" data-cfx-title="nav_shares"><i class="bi bi-people-fill"></i> <span class="d-none d-md-inline-block" data-cfx="nav_shares"></span></a>
